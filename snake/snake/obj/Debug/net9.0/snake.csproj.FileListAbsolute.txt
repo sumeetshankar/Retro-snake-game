@@ -1,0 +1,14 @@
+C:\Users\SUMEET\Desktop\DESKTOP\C#\snake\snake\bin\Debug\net9.0\snake.exe
+C:\Users\SUMEET\Desktop\DESKTOP\C#\snake\snake\bin\Debug\net9.0\snake.deps.json
+C:\Users\SUMEET\Desktop\DESKTOP\C#\snake\snake\bin\Debug\net9.0\snake.runtimeconfig.json
+C:\Users\SUMEET\Desktop\DESKTOP\C#\snake\snake\bin\Debug\net9.0\snake.dll
+C:\Users\SUMEET\Desktop\DESKTOP\C#\snake\snake\bin\Debug\net9.0\snake.pdb
+C:\Users\SUMEET\Desktop\DESKTOP\C#\snake\snake\obj\Debug\net9.0\snake.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\SUMEET\Desktop\DESKTOP\C#\snake\snake\obj\Debug\net9.0\snake.AssemblyInfoInputs.cache
+C:\Users\SUMEET\Desktop\DESKTOP\C#\snake\snake\obj\Debug\net9.0\snake.AssemblyInfo.cs
+C:\Users\SUMEET\Desktop\DESKTOP\C#\snake\snake\obj\Debug\net9.0\snake.csproj.CoreCompileInputs.cache
+C:\Users\SUMEET\Desktop\DESKTOP\C#\snake\snake\obj\Debug\net9.0\snake.dll
+C:\Users\SUMEET\Desktop\DESKTOP\C#\snake\snake\obj\Debug\net9.0\refint\snake.dll
+C:\Users\SUMEET\Desktop\DESKTOP\C#\snake\snake\obj\Debug\net9.0\snake.pdb
+C:\Users\SUMEET\Desktop\DESKTOP\C#\snake\snake\obj\Debug\net9.0\snake.genruntimeconfig.cache
+C:\Users\SUMEET\Desktop\DESKTOP\C#\snake\snake\obj\Debug\net9.0\ref\snake.dll
